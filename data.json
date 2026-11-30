@@ -224,9 +224,9 @@
       "text": "אוסף את נופר מירושלים",
       "who": "yogev",
       "by": "yogev",
-      "done": false,
-      "doneAt": null,
-      "doneBy": null,
+      "done": true,
+      "doneAt": "2026-11-30T16:46:41.372Z",
+      "doneBy": "yogev",
       "createdAt": "2026-11-20T12:29:36.378Z"
     }
   ],
